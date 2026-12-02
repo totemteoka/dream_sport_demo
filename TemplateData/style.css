@@ -6,7 +6,7 @@ html, body { padding: 0; margin: 0; width: 100%; height: 100%; overflow: hidden;
 #unity-canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #1d6b32 }
 .unity-mobile #unity-canvas { width: auto; height: auto }
 #unity-loading-bar { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: none }
-#unity-logo { width: 154px; height: 130px; background: url('unity-logo-dark.png') no-repeat center }
+
 #unity-progress-bar-empty { width: 141px; height: 18px; margin-top: 10px; margin-left: 6.5px; background: url('progress-bar-empty-dark.png') no-repeat center }
 #unity-progress-bar-full { width: 0%; height: 18px; margin-top: 10px; background: url('progress-bar-full-dark.png') no-repeat center }
 #unity-footer { display: none }
@@ -14,3 +14,30 @@ html, body { padding: 0; margin: 0; width: 100%; height: 100%; overflow: hidden;
 #unity-build-title { float: right; margin-right: 10px; line-height: 38px; font-family: arial; font-size: 18px }
 #unity-fullscreen-button { cursor:pointer; float: right; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
 #unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }
+
+/* DHS_WEBGL_BRAND_LOGO */
+#unity-logo {
+  width: 320px; height: 120px;
+  background: url('dream-head-logo.png') no-repeat center / contain;
+}
+#unity-loading-bar { display: none !important; }
+#unity-canvas.dhs-boot-hide-canvas { opacity: 0 !important; }
+#dhs-brand-cover {
+  position: absolute; inset: 0; z-index: 40;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: #05080f;
+  transition: opacity 0.4s ease;
+}
+#dhs-brand-cover.dhs-brand-cover-hide { opacity: 0; pointer-events: none; }
+#dhs-brand-logo {
+  width: min(78vw, 480px); height: auto; max-height: min(36vw, 200px);
+  object-fit: contain; display: block;
+}
+#dhs-brand-progress {
+  width: min(56vw, 280px); height: 10px; margin-top: 22px;
+  border-radius: 999px; background: rgba(255,255,255,0.18); overflow: hidden;
+}
+#dhs-brand-progress-fill {
+  width: 0%; height: 100%; background: linear-gradient(90deg, #ffd76a, #ff9a3c);
+  transition: width 0.12s linear;
+}

@@ -9,7 +9,13 @@
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+      <!-- DHS_WEBGL_BRAND_COVER: replace Made-with-Unity with Dream Head Sports -->
+      <div id="dhs-brand-cover" aria-hidden="true">
+        <img id="dhs-brand-logo" src="TemplateData/dream-head-logo.png" alt="Dream Head Sports" />
+        <div id="dhs-brand-progress"><div id="dhs-brand-progress-fill"></div></div>
+      </div>
+
+      <canvas id="unity-canvas" class="dhs-boot-hide-canvas" width=960 height=600 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
@@ -57,13 +63,13 @@
       }
 
       var buildUrl = "Build";
-      var buildVer = "20261119064043";
+      var buildVer = "20261202034845";
       // DHS_WEBGL_NO_IDB_CACHE: a stale Unity indexedDB data blob revalidates as 304 and the loader waits forever at the end of the progress bar.
       var loaderUrl = buildUrl + "/WebGL_staging.loader.js?v=" + buildVer;
       var config = {
-        dataUrl: buildUrl + "/WebGL_staging.data?v=" + buildVer,
-        frameworkUrl: buildUrl + "/WebGL_staging.framework.js?v=" + buildVer,
-        codeUrl: buildUrl + "/WebGL_staging.wasm?v=" + buildVer,
+        dataUrl: buildUrl + "/WebGL_staging.data.unityweb?v=" + buildVer,
+        frameworkUrl: buildUrl + "/WebGL_staging.framework.js.unityweb?v=" + buildVer,
+        codeUrl: buildUrl + "/WebGL_staging.wasm.unityweb?v=" + buildVer,
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DreamHeadSoccer",
         productName: "Dream Head Soccer",
@@ -149,9 +155,27 @@
       script.onload = () => {
         createUnityInstance(canvas, config, (progress) => {
           progressBarFull.style.width = 100 * progress + "%";
+          var dhsFill = document.getElementById("dhs-brand-progress-fill");
+          if (dhsFill) dhsFill.style.width = (100 * progress) + "%"; // DHS_WEBGL_PROGRESS
               }).then((unityInstance) => {
-                loadingBar.style.display = "none";
+                                loadingBar.style.display = "none";
                 fitUnityCanvas();
+                (function () {
+                  var cover = document.getElementById("dhs-brand-cover");
+                  var canvasEl = document.getElementById("unity-canvas");
+                  if (!cover) {
+                    if (canvasEl) canvasEl.classList.remove("dhs-boot-hide-canvas");
+                    return;
+                  }
+                  // Hold Dream Head Sports logo until Personal Made-with-Unity splash ends.
+                  setTimeout(function () {
+                    if (canvasEl) canvasEl.classList.remove("dhs-boot-hide-canvas");
+                    cover.classList.add("dhs-brand-cover-hide");
+                    setTimeout(function () {
+                      if (cover && cover.parentNode) cover.parentNode.removeChild(cover);
+                    }, 450);
+                  }, 4200);
+                })();
                 /* DHS_WEBGL_KEYBOARD_PATCH */
                 canvas.setAttribute("tabindex", "0");
                 canvas.focus();

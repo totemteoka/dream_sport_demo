@@ -1,0 +1,116 @@
+ManifestFileVersion: 0
+CRC: 1371238265
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ebfd99b5f50e2654248f0db044c3c87f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 290ac86f1a838523d8a12045c349b434
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ebfd99b5f50e2654248f0db044c3c87f
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 50
+  Script: {instanceID: 0}
+- Class: 58
+  Script: {instanceID: 0}
+- Class: 60
+  Script: {instanceID: 0}
+- Class: 61
+  Script: {instanceID: 0}
+- Class: 62
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 81
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 96
+  Script: {instanceID: 0}
+- Class: 102
+  Script: {instanceID: 0}
+- Class: 104
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6bf4663b26d3eb2458589c13c3b680c5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 50effa1f968e34abca1c48e9ebeba4f6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a93e74d81591d084ea713f7a6c28024e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ad40bcbaebf13a548999fc6e105ba67a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0ad065c9f7e2bd848a5fbb57d482b52e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 868d3d657993b924a98788006bbe3eae, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 285d68df9749983429232465153dd35c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 62a257c20a28f9045ab123a9c9fd424d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5bde901eb432c9b4ba658d535b4b317c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ee2ffa4f91bb37a47aeafb671e6dcd8c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cb1372b9162e4c64c8db077249a24009, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8fe1296609e81c440aafb56c3dd82382, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 30ac49ec859edd84785004bc14cf85ce, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2b005891a5d1c45cc8cea8c713a8bfe2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c11a97b0da5321e4785475ddde74a0e2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b1be617e827fa39448230cf7d08864cd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5fbd08ef5bd07d54db0a9dea3fff0f6c, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 124
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 157
+  Script: {instanceID: 0}
+- Class: 196
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 850595691
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Games/Basketball/Scenes/BasketballMain.unity
+- Assets/Games/Basketball/Scenes/BasketballGame.unity
+- Assets/Games/Basketball/Scenes/BasketballSetting.unity
+Dependencies: []

@@ -1,0 +1,10 @@
+ManifestFileVersion: 0
+CRC: 3147469866
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: volleyball
+      Dependencies: {}
+    Info_1:
+      Name: basketball
+      Dependencies: {}
