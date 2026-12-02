@@ -9,9 +9,9 @@
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
-      <!-- DHS_WEBGL_BRAND_COVER: replace Made-with-Unity with Dream Head Sports -->
+      <!-- DHS_WEBGL_BRAND_COVER: replace Made-with-Unity with Dream Soccer -->
       <div id="dhs-brand-cover" aria-hidden="true">
-        <img id="dhs-brand-logo" src="TemplateData/dream-head-logo.png" alt="Dream Head Sports" />
+        <img id="dhs-brand-logo" src="TemplateData/dream-head-logo.png" alt="Dream Soccer" />
         <div id="dhs-brand-progress"><div id="dhs-brand-progress-fill"></div></div>
       </div>
 
@@ -63,7 +63,7 @@
       }
 
       var buildUrl = "Build";
-      var buildVer = "20261202043059";
+      var buildVer = "20261202095909";
       // DHS_WEBGL_NO_IDB_CACHE: a stale Unity indexedDB data blob revalidates as 304 and the loader waits forever at the end of the progress bar.
       var loaderUrl = buildUrl + "/WebGL_staging.loader.js?v=" + buildVer;
       var config = {
@@ -167,7 +167,7 @@
                     if (canvasEl) canvasEl.classList.remove("dhs-boot-hide-canvas");
                     return;
                   }
-                  // Hold Dream Head Sports logo until Personal Made-with-Unity splash ends.
+                  // Hold the Dream Soccer logo until Personal Made-with-Unity splash ends.
                   setTimeout(function () {
                     if (canvasEl) canvasEl.classList.remove("dhs-boot-hide-canvas");
                     cover.classList.add("dhs-brand-cover-hide");
